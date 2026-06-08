@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_bb3facdf00e62235573a31fdd697b375 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_bb3facdf00e62235573a31fdd697b375" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_bb3facdf00e62235573a31fdd697b375 = L.map(
+                "map_bb3facdf00e62235573a31fdd697b375",
+                {
+                    center: [14.4, 101.4],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c8b0f46280a9250b624888af86004f62 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c8b0f46280a9250b624888af86004f62.addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var marker_bc0b48759fb733a3e2ca9cc9b4b0e475 = L.marker(
+                [14.439, 101.372],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_a45f957d7c7945b52491252559714f03 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2c561a9c242d971ad29148cdb41508cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf4dfc79895d7d22e4178c88bd61a112 = $(`<div id="html_cf4dfc79895d7d22e4178c88bd61a112" style="width: 100.0%; height: 100.0%;">POI: Visitor Center (Weight: 10)</div>`)[0];
+                popup_2c561a9c242d971ad29148cdb41508cc.setContent(html_cf4dfc79895d7d22e4178c88bd61a112);
+            
+        
+
+        marker_bc0b48759fb733a3e2ca9cc9b4b0e475.bindPopup(popup_2c561a9c242d971ad29148cdb41508cc)
+        ;
+
+        
+    
+    
+                marker_bc0b48759fb733a3e2ca9cc9b4b0e475.setIcon(icon_a45f957d7c7945b52491252559714f03);
+            
+    
+            var marker_9eadd67bf96b58de1b2642cffbcbe84c = L.marker(
+                [14.288, 101.372],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_927a1e4fbbd55a373ef909f8f487efdd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1061fbc83b768f9e930fa4cc2ef96b80 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_944d5a4120d92e5567f81ac0f1092bdb = $(`<div id="html_944d5a4120d92e5567f81ac0f1092bdb" style="width: 100.0%; height: 100.0%;">POI: Haew Narok Waterfall (Weight: 8)</div>`)[0];
+                popup_1061fbc83b768f9e930fa4cc2ef96b80.setContent(html_944d5a4120d92e5567f81ac0f1092bdb);
+            
+        
+
+        marker_9eadd67bf96b58de1b2642cffbcbe84c.bindPopup(popup_1061fbc83b768f9e930fa4cc2ef96b80)
+        ;
+
+        
+    
+    
+                marker_9eadd67bf96b58de1b2642cffbcbe84c.setIcon(icon_927a1e4fbbd55a373ef909f8f487efdd);
+            
+    
+            var marker_eebcb3a9a2fab736037da9ea79fb9294 = L.marker(
+                [14.433, 101.417],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_f23de6b195f986ed73f29fe15f85e1ad = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a7f0c9526dff038194b03f4230cfc8a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_058b838b5497dc7b78870265e259f72a = $(`<div id="html_058b838b5497dc7b78870265e259f72a" style="width: 100.0%; height: 100.0%;">POI: Haew Suwat Waterfall (Weight: 7)</div>`)[0];
+                popup_a7f0c9526dff038194b03f4230cfc8a8.setContent(html_058b838b5497dc7b78870265e259f72a);
+            
+        
+
+        marker_eebcb3a9a2fab736037da9ea79fb9294.bindPopup(popup_a7f0c9526dff038194b03f4230cfc8a8)
+        ;
+
+        
+    
+    
+                marker_eebcb3a9a2fab736037da9ea79fb9294.setIcon(icon_f23de6b195f986ed73f29fe15f85e1ad);
+            
+    
+            var marker_8f89c53d3d902f062030dd91fd0e606e = L.marker(
+                [14.358, 101.401],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_2a4408f66aa15ca6f4d754ad947d994e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_29530f207d65b0ee6f080b79a99d8458 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa672517d5e471fac681017c78de4585 = $(`<div id="html_aa672517d5e471fac681017c78de4585" style="width: 100.0%; height: 100.0%;">POI: Khao Khiao Viewpoint (Weight: 5)</div>`)[0];
+                popup_29530f207d65b0ee6f080b79a99d8458.setContent(html_aa672517d5e471fac681017c78de4585);
+            
+        
+
+        marker_8f89c53d3d902f062030dd91fd0e606e.bindPopup(popup_29530f207d65b0ee6f080b79a99d8458)
+        ;
+
+        
+    
+    
+                marker_8f89c53d3d902f062030dd91fd0e606e.setIcon(icon_2a4408f66aa15ca6f4d754ad947d994e);
+            
+    
+            var marker_b9b2dc22c404c60243b5de8d4bdba00d = L.marker(
+                [14.536, 101.401],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_2f7a7138ca222d6fde32ceb907005244 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cb843afd0b01ec444538e740f887e35d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_38ed1fe8cb9d865976b74ed481e1c1dc = $(`<div id="html_38ed1fe8cb9d865976b74ed481e1c1dc" style="width: 100.0%; height: 100.0%;">POI: Palio Khao Yai (Weight: 9)</div>`)[0];
+                popup_cb843afd0b01ec444538e740f887e35d.setContent(html_38ed1fe8cb9d865976b74ed481e1c1dc);
+            
+        
+
+        marker_b9b2dc22c404c60243b5de8d4bdba00d.bindPopup(popup_cb843afd0b01ec444538e740f887e35d)
+        ;
+
+        
+    
+    
+                marker_b9b2dc22c404c60243b5de8d4bdba00d.setIcon(icon_2f7a7138ca222d6fde32ceb907005244);
+            
+    
+            var marker_cd69c1a3cb55533db0fc8b0c29ca5671 = L.marker(
+                [14.321, 101.621],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_fd5fa21bd37600d939a334d0658ddb85 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6ff736f7cf893396fac1a8dc4f410c4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd0469333088342bb09b5c6445bcc883 = $(`<div id="html_cd0469333088342bb09b5c6445bcc883" style="width: 100.0%; height: 100.0%;">POI: Thap Lan Entry (Weight: 4)</div>`)[0];
+                popup_6ff736f7cf893396fac1a8dc4f410c4c.setContent(html_cd0469333088342bb09b5c6445bcc883);
+            
+        
+
+        marker_cd69c1a3cb55533db0fc8b0c29ca5671.bindPopup(popup_6ff736f7cf893396fac1a8dc4f410c4c)
+        ;
+
+        
+    
+    
+                marker_cd69c1a3cb55533db0fc8b0c29ca5671.setIcon(icon_fd5fa21bd37600d939a334d0658ddb85);
+            
+    
+            var marker_492bee3363c20049797e315b402a7adc = L.marker(
+                [14.218, 101.385],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_fd6b11eb1f332aacb2a2f77ec5d0bbf2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9e1936966777968a6c629c279601fa89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_105fd4b46ca7d0ba1420cc625940b96a = $(`<div id="html_105fd4b46ca7d0ba1420cc625940b96a" style="width: 100.0%; height: 100.0%;">POI: Prachinburi Gate (Weight: 6)</div>`)[0];
+                popup_9e1936966777968a6c629c279601fa89.setContent(html_105fd4b46ca7d0ba1420cc625940b96a);
+            
+        
+
+        marker_492bee3363c20049797e315b402a7adc.bindPopup(popup_9e1936966777968a6c629c279601fa89)
+        ;
+
+        
+    
+    
+                marker_492bee3363c20049797e315b402a7adc.setIcon(icon_fd6b11eb1f332aacb2a2f77ec5d0bbf2);
+            
+    
+            var marker_d090596ccc3eec330c87725a6918d2a5 = L.marker(
+                [14.562, 101.388],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_753c98b4894f459d1d90dec1c8f891e0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5e2f5284082aa77df3585b371b359d72 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2d0759a88f648488840a55230e60193 = $(`<div id="html_d2d0759a88f648488840a55230e60193" style="width: 100.0%; height: 100.0%;">POI: Pak Chong Gate (Weight: 9)</div>`)[0];
+                popup_5e2f5284082aa77df3585b371b359d72.setContent(html_d2d0759a88f648488840a55230e60193);
+            
+        
+
+        marker_d090596ccc3eec330c87725a6918d2a5.bindPopup(popup_5e2f5284082aa77df3585b371b359d72)
+        ;
+
+        
+    
+    
+                marker_d090596ccc3eec330c87725a6918d2a5.setIcon(icon_753c98b4894f459d1d90dec1c8f891e0);
+            
+    
+            var marker_d1d878e73637879b71a1b5acb01659be = L.marker(
+                [14.387991535758777, 101.25112169643097],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_e2e97ecaa61ddaeff921394ec49319b4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flash",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5271a92672a6c63a78c8e8c73952fd1d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f861cd8b2744bd4f60d35757d62f61ee = $(`<div id="html_f861cd8b2744bd4f60d35757d62f61ee" style="width: 100.0%; height: 100.0%;">Classical Station 1</div>`)[0];
+                popup_5271a92672a6c63a78c8e8c73952fd1d.setContent(html_f861cd8b2744bd4f60d35757d62f61ee);
+            
+        
+
+        marker_d1d878e73637879b71a1b5acb01659be.bindPopup(popup_5271a92672a6c63a78c8e8c73952fd1d)
+        ;
+
+        
+    
+    
+                marker_d1d878e73637879b71a1b5acb01659be.setIcon(icon_e2e97ecaa61ddaeff921394ec49319b4);
+            
+    
+            var marker_0117b583d490ff9b15c3e53915f43e7b = L.marker(
+                [14.500849402276147, 101.42761383285607],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_4407482eeafd55e11e84782692d3a3a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flash",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ab7871ac185706e3ccfd8ad470ebeca3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab7b29e85ce1e49081259e7c5d4ff969 = $(`<div id="html_ab7b29e85ce1e49081259e7c5d4ff969" style="width: 100.0%; height: 100.0%;">Classical Station 2</div>`)[0];
+                popup_ab7871ac185706e3ccfd8ad470ebeca3.setContent(html_ab7b29e85ce1e49081259e7c5d4ff969);
+            
+        
+
+        marker_0117b583d490ff9b15c3e53915f43e7b.bindPopup(popup_ab7871ac185706e3ccfd8ad470ebeca3)
+        ;
+
+        
+    
+    
+                marker_0117b583d490ff9b15c3e53915f43e7b.setIcon(icon_4407482eeafd55e11e84782692d3a3a7);
+            
+    
+            var marker_ea1008e8bf3b31923c687cfdcf45d74a = L.marker(
+                [14.301065253198074, 101.45721119333469],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_ff58b78278224707f00ccb4b9454f5b8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flash",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_24919410da6a038a58f41ac9049cd747 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c6e45554827aa383fcb1f68f8a9209a5 = $(`<div id="html_c6e45554827aa383fcb1f68f8a9209a5" style="width: 100.0%; height: 100.0%;">Classical Station 3</div>`)[0];
+                popup_24919410da6a038a58f41ac9049cd747.setContent(html_c6e45554827aa383fcb1f68f8a9209a5);
+            
+        
+
+        marker_ea1008e8bf3b31923c687cfdcf45d74a.bindPopup(popup_24919410da6a038a58f41ac9049cd747)
+        ;
+
+        
+    
+    
+                marker_ea1008e8bf3b31923c687cfdcf45d74a.setIcon(icon_ff58b78278224707f00ccb4b9454f5b8);
+            
+    
+            var marker_b2e8875eade3a8e417f74ce8d227e54e = L.marker(
+                [14.439, 101.372],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_8bab6c2c9fb30e8e2635704e56b72ca9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ec19612b3f677301ae9c2ddcffca7f52 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2da6c1d6aa2a7a1e4d7016df3dfb2472 = $(`<div id="html_2da6c1d6aa2a7a1e4d7016df3dfb2472" style="width: 100.0%; height: 100.0%;">Quantum Station 1</div>`)[0];
+                popup_ec19612b3f677301ae9c2ddcffca7f52.setContent(html_2da6c1d6aa2a7a1e4d7016df3dfb2472);
+            
+        
+
+        marker_b2e8875eade3a8e417f74ce8d227e54e.bindPopup(popup_ec19612b3f677301ae9c2ddcffca7f52)
+        ;
+
+        
+    
+    
+                marker_b2e8875eade3a8e417f74ce8d227e54e.setIcon(icon_8bab6c2c9fb30e8e2635704e56b72ca9);
+            
+    
+            var marker_697112e0b6c84853c9b83bfb8a827567 = L.marker(
+                [14.358, 101.401],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_2938be282ff5d1b5e7d3065794351fae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_729b09e27df82df2c73888f97d4eb879 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_403b2c0f28ace4fa3ce6d2dc3d7c374b = $(`<div id="html_403b2c0f28ace4fa3ce6d2dc3d7c374b" style="width: 100.0%; height: 100.0%;">Quantum Station 2</div>`)[0];
+                popup_729b09e27df82df2c73888f97d4eb879.setContent(html_403b2c0f28ace4fa3ce6d2dc3d7c374b);
+            
+        
+
+        marker_697112e0b6c84853c9b83bfb8a827567.bindPopup(popup_729b09e27df82df2c73888f97d4eb879)
+        ;
+
+        
+    
+    
+                marker_697112e0b6c84853c9b83bfb8a827567.setIcon(icon_2938be282ff5d1b5e7d3065794351fae);
+            
+    
+            var marker_f2d3f4bf7440fdc29ae3f1e8e77db6ff = L.marker(
+                [14.218, 101.385],
+                {
+}
+            ).addTo(map_bb3facdf00e62235573a31fdd697b375);
+        
+    
+            var icon_7e7f12e07149d843e5809eba37638f79 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "bolt",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_19e0df34e0b19093756b03d77113d740 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f058c3b26a984b34c70580ad3370564 = $(`<div id="html_9f058c3b26a984b34c70580ad3370564" style="width: 100.0%; height: 100.0%;">Quantum Station 3</div>`)[0];
+                popup_19e0df34e0b19093756b03d77113d740.setContent(html_9f058c3b26a984b34c70580ad3370564);
+            
+        
+
+        marker_f2d3f4bf7440fdc29ae3f1e8e77db6ff.bindPopup(popup_19e0df34e0b19093756b03d77113d740)
+        ;
+
+        
+    
+    
+                marker_f2d3f4bf7440fdc29ae3f1e8e77db6ff.setIcon(icon_7e7f12e07149d843e5809eba37638f79);
+            
+</script>
+</html>

@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "lat": 14.288,
+        "lon": 101.372,
+        "nearest_landmark": "Haew Narok Waterfall"
+    },
+    {
+        "id": 2,
+        "lat": 14.536,
+        "lon": 101.401,
+        "nearest_landmark": "Palio Khao Yai"
+    },
+    {
+        "id": 3,
+        "lat": 14.321,
+        "lon": 101.621,
+        "nearest_landmark": "Thap Lan Entry"
+    }
+]

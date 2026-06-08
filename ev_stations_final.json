@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "lat": 14.439,
+        "lon": 101.372,
+        "nearest_landmark": "Visitor Center"
+    },
+    {
+        "id": 2,
+        "lat": 14.358,
+        "lon": 101.401,
+        "nearest_landmark": "Khao Khiao Viewpoint"
+    },
+    {
+        "id": 3,
+        "lat": 14.218,
+        "lon": 101.385,
+        "nearest_landmark": "Prachinburi Gate"
+    }
+]

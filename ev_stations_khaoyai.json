@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "lat": 14.266285075082127,
+        "lon": 101.35570826730232,
+        "nearest_landmark": "Haew Narok Waterfall"
+    },
+    {
+        "id": 2,
+        "lat": 14.525396041632643,
+        "lon": 101.63195682536684,
+        "nearest_landmark": "Thap Lan Entry"
+    },
+    {
+        "id": 3,
+        "lat": 14.417145085093289,
+        "lon": 101.38756871119347,
+        "nearest_landmark": "Visitor Center"
+    },
+    {
+        "id": 4,
+        "lat": 14.515052044211487,
+        "lon": 101.46743202717002,
+        "nearest_landmark": "Palio Khao Yai"
+    },
+    {
+        "id": 5,
+        "lat": 14.312113344830383,
+        "lon": 101.61003677852874,
+        "nearest_landmark": "Thap Lan Entry"
+    },
+    {
+        "id": 6,
+        "lat": 14.554680960382798,
+        "lon": 101.37105904498785,
+        "nearest_landmark": "Pak Chong Gate"
+    }
+]
